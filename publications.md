@@ -7,6 +7,8 @@ _Please get in touch if you would like to read any of these but don’t have acc
 # JOURNAL ARTICLES
 
 
+- **Pronina, M.**, Knyazev, S., & Vanrell, M.M. (2026). Intonation of yes-no questions in multilingual Russian-speaking heritage children. Linguistic Approaches to Bilingualism. Advance online publication. [https://doi.org/10.1075/lab.25110.pro](https://www.jbe-platform.com/content/journals/10.1075/lab.25110.pro)
+
 - **Pronina, M.**, Florit-Pons, J., Coego, S., Prieto, P. (2026). The MultiModal Imitation Task: A validation study. _Journal of Monolingual and Bilingual Speech_. doi: [10.3138/jmbs-2024-0016](https://doi.or10.3138/jmbs-2024-0016)
 
 - Florit-Pons, J., **Pronina, M.**, Coego, S., & Prieto, P. (2026). Multimodal imitation reveals differences in typically developing children and children with neurodevelopmental disorders. _Cognitive Development, 77_, 101668, doi: [10.1016/j.cogdev.2025.101668](https://doi.org/10.1016/j.cogdev.2025.101668)
@@ -31,7 +33,9 @@ vowels: three Russian dialects. _Russian Linguistics_, _48_:10. doi: [10.1007/s1
 # BOOK CHAPTERS
 
 
-- **Pronina, M.**, Feldhausen, I., & Prieto, P. (in press). Expressivity and Prosody. In Gutzmann, D. & Turgay, K. (Eds.), _The Oxford Handbook of Expressivity_ (pp. 352–373). Oxford University Press. doi: [https://doi.org/10.1093/oxfordhb/9780198869450.001.0001](https://doi.org/10.1093/oxfordhb/9780198869450.001.0001)
+- Vanrell, M.M, **Pronina, M.**, & Fernández Soriano, O. (to appear in 2027). The syntax and prosody of interrogatives: Dialectal variation in European Spanish. In Rao, R. (Ed.), Contemporary approaches to variation in Spanish intonation. _John Benjamins_.
+
+- **Pronina, M.**, Feldhausen, I., & Prieto, P. (2026). Expressivity and Prosody. In Gutzmann, D. & Turgay, K. (Eds.), _The Oxford Handbook of Expressivity_ (pp. 352–373). Oxford University Press. doi: [https://doi.org/10.1093/oxfordhb/9780198869450.001.0001](https://doi.org/10.1093/oxfordhb/9780198869450.001.0001)
   
 - **Pronina, M.**, Prieto, P. (2024). Acquisition of suprasegmental phonology in child bilingualism. In M. Amengual (Eds.), _Cambridge Handbook of Bilingual Phonetics and Phonology_ (pp. 359–382). Cambridge University Press. doi: [https://doi.org/10.1017/9781009105767.017](https://doi.org/10.1017/9781009105767.017)
 
