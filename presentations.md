@@ -7,7 +7,9 @@ title: "presentations"
 
 ## Invited talks
 
-**Pronina, M.** (2026, October 14). How gesture and prosody reveal differences in language development. Seminar series of Centre for Speech, Hearing, & Communication Research (CSHCR). Cardiff Metropolitan University, Cardiff, Wales, UK.
+**Pronina, M.** (2026, Nov. 23). _The effects of language exposure on the acquisition of heritage prosody_. ROLLING group (Research on Language and Linguistics) seminars. Universitat Rovira i Virgili, Tarragona, Spain.
+
+**Pronina, M.** (2026, October 14). _How gesture and prosody reveal differences in language development_. Seminar series of Centre for Speech, Hearing, & Communication Research (CSHCR). Cardiff Metropolitan University, Cardiff, Wales, UK.
 
 **Pronina, M.** , & Florit-Pons, J. (2026, June 9). _El Litmus Sentence Task Repetition: adaptacions i guies de correcció_. ALLENCAM Talks. Universitat Pompeu Fabra, Barcelona, Spain.
 
